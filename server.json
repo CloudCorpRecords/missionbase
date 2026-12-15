@@ -1,0 +1,70 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Giljo HQ project platform: projects, tasks, roadmaps and agent jobs for your workspace.",
+  "name": "io.github.CloudCorpRecords/missionbase",
+  "packages": [
+    {
+      "identifier": "@reneturcios/missionbase",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0",
+      "environmentVariables": [
+        {
+          "name": "MISSIONBASE_API_KEY",
+          "description": "API key from your Giljo HQ instance's Connect tab; sent as a Bearer token on every forwarded call. Giljo HQ rejects unauthenticated calls.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    },
+    {
+      "identifier": "ghcr.io/cloudcorprecords/missionbase:0.1.0",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "registryType": "oci",
+      "runtimeArguments": [
+        {
+          "name": "--rm",
+          "type": "named"
+        },
+        {
+          "name": "-i",
+          "type": "named"
+        }
+      ],
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MISSIONBASE_API_KEY",
+          "description": "API key from your Giljo HQ instance's Connect tab; sent as a Bearer token on every forwarded call. Giljo HQ rejects unauthenticated calls.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/CloudCorpRecords/missionbase"
+  },
+  "version": "0.1.0"
+}
